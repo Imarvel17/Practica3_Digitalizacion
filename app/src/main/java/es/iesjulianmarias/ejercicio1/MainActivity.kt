@@ -78,7 +78,7 @@ fun GreetingPreview() {
         Greeting("DAM")
     }
 }
-
+//soy un comentario
 @Composable
 fun MultipleEstiloEnTexto(innerPadding: PaddingValues) {
     Surface(color = Color.Gray) {
